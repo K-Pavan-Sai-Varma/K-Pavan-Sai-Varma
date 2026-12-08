@@ -2,9 +2,10 @@
 
 # 👋 Hi, I'm Pavan Sai Varma Konduru
 
-### Python Developer | Software Developer | AI Enthusiast
-
+### Software Developer | Python & Backend Engineering | Generative AI
 *Building practical solutions, solving problems, and continuously improving my engineering skills.*
+
+**Current Focus:** Generative AI · RAG Systems · React.js · Backend Engineering
 
 </div>
 
@@ -95,16 +96,14 @@ I enjoy building practical applications that combine backend engineering, databa
   <strong>Understand the Problem → Build the Solution → Test the Logic → Deploy → Improve Continuously</strong>
 </p>
 
-### Currently Learning & Building
+### 🚀 Currently Exploring & Building
 
-- `Python Backend Development`
-- `FastAPI` · `Flask` · `REST API Design`
-- `SQL` · `PostgreSQL` · `Database Integration`
-- `Full-Stack Web Development`
-- `Data Structures & Algorithms`
-- `Generative AI` · `LLM Integration`
-- `Retrieval-Augmented Generation (RAG)`
-- `Cloud Deployment` · `CI/CD Fundamentals`
+- **Generative AI & LLMs** — LLM integration, prompt engineering, and AI-powered applications.
+- **Retrieval-Augmented Generation (RAG)** — Document chunking, embeddings, vector databases, and contextual response generation.
+- **Information Retrieval** — Semantic Search, BM25, Hybrid Search, Reciprocal Rank Fusion (RRF), and Cross-Encoder Reranking.
+- **React.js** — Components, Hooks, State Management, and REST API integration.
+- **Backend Engineering** — FastAPI, scalable REST APIs, authentication, and database optimization.
+- **Cloud & DevOps** — Application deployment, Docker, and CI/CD fundamentals.
 
 ---
 
