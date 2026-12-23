@@ -1,7 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:0D9488&height=180&section=header&text=Pavan%20Sai%20Varma%20Konduru&fontSize=34&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40" alt="Pavan Sai Varma Konduru" width="100%" />
-
+<img src="./midnight-burgundy-banner.svg" 
+     alt="Pavan Sai Varma Konduru" 
+     width="100%" />
 ### Software Developer | Python & Backend Engineering | Generative AI
 
 **Building reliable software, evidence-grounded AI systems, and practical solutions.**
@@ -204,6 +205,6 @@ I practice Data Structures and Algorithms in Python to strengthen algorithmic th
 
 *Building today. Solving tomorrow. Growing every day.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:0D9488&height=100&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:321C2B,55:783C4C,100:A56863&height=100&section=footer" width="100%" alt="" />
 
 </div>
