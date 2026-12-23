@@ -199,7 +199,19 @@ I practice Data Structures and Algorithms in Python to strengthen algorithmic th
 
 ### Let's Connect
 
-[LinkedIn](https://www.linkedin.com/in/konduru-pavan-sai-varma/) · [Email](mailto:pavansaivarma54@gmail.com) · [Instagram](https://www.instagram.com/pavan_sai__varma/)
+<p align="center">
+  <a href="https://www.linkedin.com/in/konduru-pavan-sai-varma/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="mailto:pavansaivarma54@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  &nbsp;
+  <a href="https://www.instagram.com/pavan_sai__varma/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+</p>
 
 **Understand the problem → Design the solution → Build → Test → Deploy → Improve**
 
